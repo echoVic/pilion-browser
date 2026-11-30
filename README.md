@@ -115,7 +115,7 @@ pnpm test:e2e   # 先构建，再用 Playwright 驱动真实 Electron；目前�
 
 ## 打赏
 
-如果Pilion帮到了你，可以扫码请我喝杯咖啡，金额随意。
+如果 Pilion 帮到了你，可以扫码请我喝杯咖啡，金额随意。
 
 <img src="https://pilion.echovic.com/assets/support/wechat.png" alt="微信收款码" width="200">
 
