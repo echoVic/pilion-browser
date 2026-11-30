@@ -113,6 +113,14 @@ pnpm test:e2e   # builds first, then drives real Electron with Playwright; macOS
 
 [Architecture](docs/architecture.md) · [Arc features](docs/design/arc-features.md) · [Settings and menus](docs/design/settings-and-menu.md) · [Changelog](CHANGELOG.md) · [Skill for other agents](skills/pilion-browser/SKILL.md)
 
+## Support
+
+If Pilion is useful to you, feel free to buy me a coffee — any amount is welcome.
+
+<img src="https://pilion.echovic.com/assets/support/wechat.png" alt="WeChat Pay QR code" width="200">
+
+Tips are voluntary gifts — they do not buy goods or services and do not unlock any features.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).

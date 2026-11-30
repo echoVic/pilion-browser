@@ -113,6 +113,14 @@ pnpm test:e2e   # 先构建，再用 Playwright 驱动真实 Electron；目前�
 
 [架构说明](docs/architecture.md) · [Arc 特性设计与验收](docs/design/arc-features.md) · [设置与菜单](docs/design/settings-and-menu.md) · [更新日志](CHANGELOG.md) · [安装给其他 Agent 的 skill](skills/pilion-browser/SKILL.md)
 
+## 打赏
+
+如果Pilion帮到了你，可以扫码请我喝杯咖啡，金额随意。
+
+<img src="https://pilion.echovic.com/assets/support/wechat.png" alt="微信收款码" width="200">
+
+打赏为自愿馈赠，不提供任何商品或服务，也不解锁任何功能。
+
 ## 许可
 
 MIT，见 [LICENSE](LICENSE)。
